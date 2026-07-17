@@ -28,7 +28,7 @@ response.setDateHeader("Expires", 0);
 .backImg {
 	background: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
 		url("https://wallpaperaccess.com/full/624116.jpg");
-	height: 20vh;
+	height: 30vh;
 	width: 100%;
 	background-size: cover;
 	background-repeat: no-repeat;

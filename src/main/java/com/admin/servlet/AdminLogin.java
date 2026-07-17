@@ -23,7 +23,7 @@ public class AdminLogin extends HttpServlet {
 
 			HttpSession session = req.getSession();
 
-			if ("admin@gmail.com".equals(email) && "1234".equals(password)) {
+			if ("admin@gmail.com".equals(email) && "123".equals(password)) {
 				session.setAttribute("adminObj", new User());
 				resp.sendRedirect("admin/index.jsp");
 			} else {
