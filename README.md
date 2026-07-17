@@ -50,3 +50,18 @@ Dự án được chia thành 3 phân quyền chính:
 * **Server:** Apache Tomcat 9.
 * **Build Tool:** Maven.
 
+### Các bước chạy dự án
+**Bước 1: Clone dự án**
+Tải mã nguồn dự án về máy tính của bạn và import vào Eclipse dưới dạng **Maven Project**.
+
+**Bước 2: Cài đặt Cơ sở dữ liệu (Database)**
+1. Mở MySQL Workbench hoặc phpMyAdmin.
+2. Tạo một database mới với tên: `hospital_1`.
+3. Import file `hospital_1.sql` vào cơ sở dữ liệu vừa tạo để khởi tạo các bảng.
+
+**Bước 3: Cấu hình kết nối CSDL**
+Mở file cấu hình kết nối tại `src/main/java/com/db/DBConnect.java` và thay đổi thông tin cho khớp với MySQL trên máy của bạn:
+```java
+// Sửa username và password nếu cần thiết
+conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/hospital_1", "root", "mật_khẩu_của_bạn");
+//Tài khoản Admin mặc định là TK:admin@gmail.com MK:123 có thể sửa lại ở src/main/java/com/admin//servlet/AdminLogin.java
